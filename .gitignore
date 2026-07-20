@@ -1,8 +1,42 @@
+# Python caches and build artifacts
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments and local configuration
 .env
-*.ipynb_checkpoints
-dataset/mnist/x_train.npy
+.env.*
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating-system files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local datasets
 dataset/
-dataset/
+Chapter7/Section1_NN&CNN/data*/
+
+# Training logs and generated experiment output
+events.out.tfevents.*
+**/logs*/
+runs/
+wandb/
+
+# Model checkpoints and exported models
+*.pt
+*.pth
+*.ckpt
+*.onnx
