@@ -7,6 +7,16 @@ detailed in ./00-How-to-activate-conda/
 ## 2.pytorch_env.yaml
 What do I have in this conda?  
 numpy,matplotlib,torchvision,einops
+```
+(pytorch_env) chloe@ChloeYan:/mnt/f/Pytorch_learning$ conda list torch
+# packages in environment at /home/chloe/miniconda3/envs/pytorch_env:
+#
+# Name                    Version                   Build  Channel
+pytorch                   2.4.1               py3.8_cpu_0    pytorch
+pytorch-mutex             1.0                         cpu    pytorch
+torchaudio                2.4.1                  py38_cpu    pytorch
+torchvision               0.20.0                 py38_cpu    pytorch
+```
 
 ## 3.Some links of online courses
 - StatQuest  

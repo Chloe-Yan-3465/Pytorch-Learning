@@ -1,6 +1,6 @@
 # 第2次报告 
 2025.05.01-2025.05.14  
-已push  https://github.com/Chloe-Yan-3465/Pytorch-Learning.git
+已push  https://github.com/Chloe-Yan-3465/Pytorch-Learning.git      
 
 ## I.Pytorch部分
 
